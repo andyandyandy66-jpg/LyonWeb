@@ -1,43 +1,43 @@
 /* 頁首區 ======================================= */
 /* 平板1024px */
 
-@media (max-width: 1024px){
+@media (max-width: 1024px) {
 
-        .round_logo{
-            width:200px;
-            height: auto;
-        }   
-        
-        .mylist{
-            gap: 15px;
-        }
+    .round_logo {
+        width: 200px;
+        height: auto;
+    }
+
+    .mylist {
+        gap: 15px;
+    }
 }
 
 /* 手機 768px */
 
-@media(max-width: 768px){
-    
-    .round_logo{
+@media(max-width: 768px) {
+
+    .round_logo {
         width: 150px;
         height: auto;
     }
 
-    .navbar{
+    .navbar {
         background-color: bisque;
     }
 
-    .menu_btn{
+    .menu_btn {
         display: block;
         margin-left: auto;
         padding: 5px 20px;
         font-size: 30px;
         background-color: transparent;
-        color: rgb(105, 100, 100); 
+        color: rgb(105, 100, 100);
         border: none;
         cursor: pointer;
     }
 
-    .mylist{
+    .mylist {
         display: none;
         flex-direction: column;
         align-items: stretch;
@@ -45,20 +45,1373 @@
         padding: 0;
     }
 
-    .mylist.active{
+    .mylist.active {
         display: flex;
     }
 
-    .mylist li{
+    .mylist li {
         text-align: center;
         border-top: 1px solid burlywood;
     }
 
 
-    .mylist a{
+    .mylist a {
         display: block;
         padding: 12px;
     }
 
+
+}
+
+
+
+/* 關於我區===================================== */
+/* 平板 */
+@media(max-width: 1300px) {
+    .lyonbox {
+        width: 90%;
+        margin: 30px auto;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .lyonbox>div {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .lyonpic {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        min-height: 0;
+        max-height: none;
+        height: auto;
+        margin: 0;
+        border-radius: 30px;
+    }
+
+    .lyontitle {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .en_lyon {
+        font-size: 28px;
+        letter-spacing: 3px;
+        padding: 0;
+    }
+
+    .lyontitle h3 {
+        font-size: 32px;
+        letter-spacing: 2px;
+        padding: 0;
+    }
+
+    .about_box {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+        height: 400px;
+        margin: 0;
+        padding: 20px;
+        border-radius: 30px;
+    }
+
+    .about_box p {
+        font-size: 20px;
+        padding: 0;
+        line-height: 1.8;
+    }
+}
+
+/* 手機 */
+
+@media (max-width: 768px) {
+
+    .lyonfont {
+        width: 100%;
+    }
+
+    .lyonbox {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .lyonbox>div {
+        width: 100%;
+    }
+
+    .lyontitle {
+        text-align: center;
+    }
+
+    .en_lyon {
+        display: block;
+        font-size: 24px;
+    }
+
+    .lyontitle h3 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .lyonfont h3::after {
+        margin: 10px auto 0;
+    }
+
+    .about_box {
+        width: 100%;
+        min-width: 0;
+        margin: 0;
+        height: auto;
+        overflow-y: visible;
+        padding: 15px 20px;
+        border-radius: 20px;
+    }
+
+    .about_box p {
+        font-size: 18px;
+    }
+
+    .lyonpic {
+        display: block;
+        width: 85%;
+        margin: 0 auto;
+        border-radius: 20px;
+    }
+
+}
+
+/* 公告區======================================== */
+/* 平板 */
+@media(max-width: 1200px){
+    .post_box{
+        width:94%;
+        margin:0 auto 30px;
+    }
+
+
+        .en_news {
+        font-size: 60px;
+        letter-spacing: 5px;
+    }
+
+    .news {
+        font-size: 35px;
+        letter-spacing: 5px;
+    }
+
+    .news_post {
+        gap: 25px;
+        padding: 15px;
+    }
+
+    .news_date {
+        box-sizing: border-box;
+        flex: 0 0 120px;
+        padding-right: 12px;
+    }
+
+    .news_day {
+        font-size: 55px;
+        line-height: 1.2;
+    }
+
+    .news_month {
+        font-size: 18px;
+    }
+
+    .news_info {
+        min-width: 0;
+    }
+
+    .news_tag {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .news_text {
+        font-size: 28px;
+        overflow-wrap: anywhere;
+    }
+
+    .news_arrow {
+        flex-shrink: 0;
+        width: 30px;
+        margin-top: 0;
+        font-size: 25px;
+    }
+
+
+    .postBox {
+        padding: 30px;
+    }
+
+    #box_title {
+        font-size: 28px;
+    }
+
+    #boxContent {
+        font-size: 20px;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .en_news {
+        font-size: 36px;
+        letter-spacing: 3px;
+    }
+
+    .news {
+        font-size: 26px;
+        letter-spacing: 3px;
+    }
+
+    .news_post {
+        gap: 10px;
+        padding: 12px 5px;
+    }
+
+    .news_date {
+        flex-basis: 75px;
+        padding-right: 8px;
+    }
+
+    .news_day {
+        font-size: 36px;
+    }
+
+    .news_month {
+        font-size: 12px;
+        letter-spacing: 0;
+    }
+
+    .news_info {
+        gap: 5px;
+    }
+
+    .news_tag {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .news_text {
+        font-size: 18px;
+        letter-spacing: 0;
+        line-height: 1.5;
+    }
+
+    .news_arrow {
+        width: 20px;
+        font-size: 20px;
+    }
+
+    .news_post:hover .news_arrow {
+        transform: none;
+    }
+
+    /* 公告彈出視窗 */
+
+    .postBox {
+        width: 92%;
+        max-height: 80vh;
+        padding: 20px;
+        border-top-width: 20px;
+    }
+
+    .close_box {
+        top: 5px;
+        right: 10px;
+        font-size: 26px;
+    }
+
+    #box_date {
+        font-size: 12px;
+        letter-spacing: 1px;
+        padding-right: 30px;
+    }
+
+    #box_title {
+        font-size: 22px;
+    }
+
+    #boxContent {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+}
+
+
+/* 經歷區 ====================================== */
+
+/* 平板版 */
+@media (max-width: 1024px) {
+
+    .myProfession {
+        width: 94%;
+        padding: 24px;
+    }
+
+    .pro_title h1 {
+        font-size: 38px;
+    }
+
+    .pro_title h2 {
+        font-size: 26px;
+    }
+
+    .pro_main {
+        gap: 15px;
+    }
+
+    .pro_main #pro_img {
+        flex: 1;
+        width: 0;
+        min-width: 0;
+        min-height: 0;
+        height: clamp(220px, 45vw, 500px);
+    }
+
+    .pro_main #pro_prev,
+    .pro_main #pro_next {
+        width: 45px;
+        height: 45px;
+        font-size: 25px;
+    }
+
+    .small_img {
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    .pro_sm_img {
+        width: 100px;
+        height: 75px;
+        object-fit: contain;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .myProfession {
+        width: 96%;
+        padding: 15px 8px;
+    }
+
+    .pro_title h1 {
+        font-size: 26px;
+    }
+
+    .pro_title h2 {
+        font-size: 20px;
+    }
+
+    .pro_main {
+        gap: 8px;
+    }
+
+    .pro_main #pro_img {
+        height: clamp(180px, 60vw, 400px);
+    }
+
+    .pro_main #pro_prev,
+    .pro_main #pro_next {
+        width: 36px;
+        height: 36px;
+        font-size: 18px;
+    }
+
+    .pro_page {
+        font-size: 14px;
+    }
+
+    .small_img {
+        gap: 6px;
+    }
+
+    .pro_sm_img {
+        width: 80px;
+        height: 60px;
+    }
+
+    .small_img::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    /* 證照放大視窗 */
+
+    .pro_box #box_img {
+        max-width: 94vw;
+        max-height: 80vh;
+    }
+
+    .pro_box #pro_clsBox {
+        top: 10px;
+        right: 15px;
+        font-size: 30px;
+    }
+
+}
+
+
+/* 課程介紹 ======================================= */
+
+/* 平板 */
+@media (max-width: 1300px) {
+
+    .course_title h1 {
+        font-size: 34px;
+    }
+
+    .course_title h2 {
+        font-size: 26px;
+    }
+
+    .course_menu {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .course_menu button {
+        padding: 10px;
+        font-size: 15px;
+    }
+
+    .course_list {
+        width: 90%;
+        min-width: 0;
+        margin: 30px auto;
+    }
+
+    .course_item {
+        gap: 30px;
+        padding: 30px 0;
+        overflow: hidden;
+    }
+
+    .course_img {
+        min-width: 0;
+    }
+
+    .course_text h3 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    .course_text p {
+        font-size: 18px;
+        letter-spacing: 1px;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .course_title h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .course_title h2 {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .course_title h2::after {
+        width: 70%;
+    }
+
+    .course_menu {
+        position: static;
+        gap: 5px;
+        padding: 8px;
+    }
+
+    .course_menu button {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    .course_list {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .course_item,
+    .course_item:nth-child(even) {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 0;
+        scroll-margin-top: 170px;
+    }
+
+    .course_img,
+    .course_text {
+        width: 100%;
+    }
+
+    .course_text h3 {
+        font-size: 22px;
+        margin-bottom: 12px;
+    }
+
+    .course_text p {
+        font-size: 16px;
+        line-height: 1.8;
+        letter-spacing: 1px;
+    }
+
+    /* 保留滑入動畫，改為由下往上 */
+
+    .course_item:not(.show) .course_img,
+    .course_item:not(.show) .course_text {
+        transform: translateY(30px);
+    }
+
+}
+
+/* 收費方式 ======================================= */
+
+/* 平板 */
+@media (max-width: 1024px) {
+
+    .price_page {
+        box-sizing: border-box;
+        width: 94%;
+        padding: 15px;
+    }
+
+    .priceTitle {
+        margin-bottom: 35px;
+    }
+
+    .priceTitle h1 {
+        font-size: 50px;
+        letter-spacing: 5px;
+    }
+
+    .priceTitle h2 {
+        font-size: 26px;
+    }
+
+    .price_list {
+        gap: 30px;
+    }
+
+    .price_list h3 {
+        font-size: 28px;
+    }
+
+    .min_price {
+        gap: 15px;
+    }
+
+    .price_time {
+        font-size: 22px;
+    }
+
+    .price_money {
+        font-size: 25px;
+    }
+
+    .warning {
+        width: 90%;
+        padding-bottom: 35px;
+    }
+
+    .warning_title {
+        margin-bottom: 25px;
+    }
+
+    .warning h3 {
+        font-size: 30px;
+    }
+
+    .warning_box {
+        padding: 25px;
+        border-radius: 30px;
+    }
+
+    .warning_p {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .warning_list {
+        gap: 15px 20px;
+        padding: 0;
+    }
+
+    .warning_list li {
+        font-size: 18px;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .price_page {
+        padding: 10px;
+    }
+
+    .priceTitle {
+        margin-bottom: 25px;
+    }
+
+    .priceTitle h1 {
+        font-size: 36px;
+        letter-spacing: 3px;
+    }
+
+    .priceTitle h2 {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .price_list {
+        gap: 25px;
+    }
+
+    .price_list h3 {
+        font-size: 22px;
+    }
+
+    .min_price {
+        gap: 10px;
+        padding: 8px 0;
+    }
+
+    .price_time {
+        font-size: 16px;
+    }
+
+    .price_money {
+        font-size: 20px;
+    }
+
+    .price_line {
+        border-bottom-width: 2px;
+    }
+
+    .manyCourse_p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .warning_title {
+        margin-bottom: 20px;
+    }
+
+    .warning h3 {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+
+    .warning_box {
+        padding: 20px 15px;
+        border-radius: 20px;
+    }
+
+    .warning_p {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .warning_list {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+        grid-auto-flow: row;
+        gap: 12px;
+    }
+
+    .warning_list li {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+}
+
+
+/* 常見 Q&A ==================================== */
+
+/* 平板 */
+@media (max-width: 1024px) {
+
+    .QApage {
+        width: 94%;
+        margin: 40px auto;
+    }
+
+    .QAtitle {
+        margin-bottom: 30px;
+    }
+
+    .QAtitle h1 {
+        font-size: 45px;
+    }
+
+    .QAtitle h2 {
+        font-size: 26px;
+    }
+
+    .QAtab {
+        font-size: 22px;
+        padding: 15px;
+    }
+
+    .QAcontent {
+        padding: 25px;
+    }
+
+    .QA_box h3 {
+        font-size: 22px;
+        margin-bottom: 25px;
+    }
+
+
+
+    .reaction_list li {
+        margin-left: 30px;
+        font-size: 18px;
+        padding: 15px 0;
+    }
+
+    .reaction_list li::before {
+        font-size: 28px;
+        width: 35px;
+    }
+
+    .reaction_notice {
+        margin: 20px 0;
+        padding: 20px;
+    }
+
+    .reaction_notice p {
+        font-size: 18px;
+    }
+
+    /* 常見 Q&A */
+
+    .QA_group {
+        margin: 30px 0;
+    }
+
+    .QA_title {
+        gap: 15px;
+    }
+
+    .QA_num {
+        font-size: 32px;
+    }
+
+    .QA_title h3 {
+        font-size: 26px;
+        margin: 0;
+    }
+
+    .QA_title p {
+        font-size: 20px;
+    }
+
+    .QA_item {
+        margin-bottom: 20px;
+        border-radius: 15px;
+    }
+
+    .QA_Q {
+        padding: 15px;
+        gap: 12px;
+        font-size: 18px;
+    }
+
+    .QA_Qtext,
+    .QA_Atext {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .QA_icon {
+        flex-shrink: 0;
+    }
+
+    .QA_A {
+        padding: 12px 15px;
+        gap: 12px;
+    }
+
+    .QA_Atext {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .QApage {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .QAtitle {
+        margin-bottom: 20px;
+    }
+
+    .QAtitle h1 {
+        font-size: 32px;
+    }
+
+    .QAtitle h2 {
+        font-size: 22px;
+    }
+
+    .QAtab {
+        font-size: 16px;
+        padding: 12px 5px;
+        min-width: 0;
+    }
+
+    .QAcontent {
+        padding: 15px 10px;
+    }
+
+    .QA_box h3 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+
+    .reaction_list {
+        margin: 15px 0;
+    }
+
+    .reaction_list li {
+        margin-left: 0;
+        font-size: 16px;
+        padding: 12px 0;
+        align-items: flex-start;
+    }
+
+    .reaction_list li::before {
+        font-size: 24px;
+        width: 30px;
+    }
+
+    .reaction_notice {
+        margin: 15px 0;
+        padding: 15px;
+        border-top-width: 10px;
+    }
+
+    .reaction_notice h4 {
+        font-size: 18px;
+    }
+
+    .reaction_notice p {
+        font-size: 16px;
+    }
+
+    /* 常見 Q&A */
+
+    .QA_group {
+        margin: 20px 0;
+    }
+
+    .QA_title {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .QA_num {
+        font-size: 28px;
+    }
+
+    .QA_title h3 {
+        font-size: 20px;
+        letter-spacing: 1px;
+        margin: 0;
+    }
+
+    .QA_title p {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .QA_item {
+        margin-bottom: 15px;
+        border-radius: 10px;
+    }
+
+    .QA_Q {
+        padding: 12px 10px;
+        gap: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .QA_mark,
+    .QA_icon {
+        font-size: 20px;
+    }
+
+    .QA_A {
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    .QA_Atext {
+        font-size: 16px;
+    }
+
+}
+
+/* 位置區 =========================================== */
+
+/* 平板 */
+@media (max-width: 1024px) {
+
+    .map {
+        width: 92%;
+        margin: 40px auto;
+    }
+
+    .map_title,
+    .map_guide {
+        margin-bottom: 30px;
+    }
+
+    .map_title h1,
+    .map_guide h1 {
+        font-size: 34px;
+    }
+
+    .map_title h2,
+    .map_guide h2 {
+        font-size: 22px;
+    }
+
+
+
+    .map_top {
+        gap: 25px;
+    }
+
+    .left_map,
+    .right_map {
+        min-width: 0;
+    }
+
+    .map iframe {
+        height: 350px;
+    }
+
+    .map_nav {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .right_map h3 {
+        font-size: 24px;
+    }
+
+    .right_map h4 {
+        font-size: 20px;
+    }
+
+    .right_map p {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .map_addr {
+        padding-bottom: 15px;
+        margin-bottom: 15px;
+    }
+
+
+
+    .map_down {
+        margin-top: 40px;
+        padding-top: 30px;
+    }
+
+    .map .img_list {
+        gap: 15px;
+    }
+
+    .route_card p {
+        font-size: 17px;
+        padding: 8px;
+    }
+
+    .route_card span {
+        font-size: 18px;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .map {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .map_title,
+    .map_guide {
+        margin-bottom: 20px;
+    }
+
+    .map_title h1,
+    .map_guide h1 {
+        font-size: 28px;
+        letter-spacing: 2px;
+    }
+
+    .map_title h2,
+    .map_guide h2 {
+        font-size: 20px;
+    }
+
+    .map_title h2::after,
+    .map_guide h2::after {
+        width: 40%;
+    }
+
+
+    .map_top {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .left_map,
+    .right_map {
+        width: 100%;
+    }
+
+    .map iframe {
+        height: 280px;
+    }
+
+    .map_nav {
+        margin-top: 10px;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+    .right_map h3 {
+        font-size: 22px;
+    }
+
+    .right_map h4 {
+        font-size: 18px;
+    }
+
+    .right_map p {
+        font-size: 16px;
+    }
+
+
+    .map_down {
+        margin-top: 30px;
+        padding-top: 25px;
+    }
+
+    .map_guide p {
+        font-size: 14px;
+    }
+
+    .map .img_list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .route_card span {
+        font-size: 16px;
+    }
+
+    .route_card p {
+        font-size: 14px;
+        padding: 8px;
+        line-height: 1.6;
+    }
+
+
+    .map .big_img img {
+        max-width: 95%;
+        max-height: 75vh;
+        border-radius: 5px;
+    }
+
+    .map .img_cls {
+        top: 10px;
+        right: 15px;
+        font-size: 35px;
+    }
+
+}
+
+
+/* 立即預約 ======================================= */
+
+/* 平板 */
+@media (max-width: 1024px) {
+
+    .reservation_page {
+        width: 92%;
+        margin: 40px auto;
+    }
+
+    .reservation_title h1 {
+        font-size: 45px;
+        letter-spacing: 3px;
+    }
+
+    .reservation_title h2 {
+        font-size: 30px;
+    }
+
+    .reservation_content {
+        padding: 15px 20px;
+        margin-bottom: 30px;
+    }
+
+    .reservation_content h3 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .reservation_content p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .reservation_call {
+        padding: 15px;
+    }
+
+    .lyon_phone,
+    .lyon_line {
+        min-width: 0;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .reservation_call h3 {
+        font-size: 22px;
+    }
+
+    .reservation_call p {
+        font-size: 18px;
+    }
+
+    .phone_num {
+        font-size: 22px;
+    }
+
+    .lyon_QR {
+        width: 160px;
+        max-width: 100%;
+    }
+
+    .phone_btn,
+    .lyon_line_btn {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .reservation_page {
+        margin: 25px auto;
+    }
+
+    .reservation_title {
+        margin-bottom: 20px;
+    }
+
+    .reservation_title h1 {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .reservation_title h2 {
+        font-size: 24px;
+        letter-spacing: 3px;
+    }
+
+    .reservation_content {
+        padding: 15px;
+        margin-bottom: 25px;
+    }
+
+    .reservation_content h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .reservation_content p {
+        font-size: 16px;
+    }
+
+
+
+    .reservation_call {
+        flex-direction: column;
+        padding: 0;
+    }
+
+    .lyon_phone,
+    .lyon_line {
+        padding: 25px 10px;
+        gap: 12px;
+    }
+
+    .lyon_phone {
+        border-right: none;
+        border-bottom: 1px solid #c5a77a;
+    }
+
+    .reservation_call h3 {
+        font-size: 22px;
+    }
+
+    .reservation_call p {
+        font-size: 16px;
+    }
+
+    .phone_num {
+        font-size: 22px;
+    }
+
+    .phone_icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .lyon_QR {
+        width: 150px;
+    }
+
+    .lyon_QR img {
+        border-radius: 20px;
+    }
+
+    .lyon_line span {
+        font-size: 14px;
+    }
+
+    .phone_btn,
+    .lyon_line_btn {
+        box-sizing: border-box;
+        width: 80%;
+        max-width: 280px;
+        padding: 12px 15px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+}
+
+/* 頁尾======================================== */
+
+/* 平板 */
+@media (max-width: 1024px) {
+
+    .footer {
+        padding: 15px 20px;
+    }
+
+    .footer_content {
+        gap: 20px;
+    }
+
+    .footer_info,
+    .footer_nav {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .footer_info p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .footer_links {
+        gap: 8px 12px;
+    }
+
+}
+
+
+/* 手機 */
+@media (max-width: 768px) {
+
+    .footer {
+        padding: 20px 15px 10px;
+    }
+
+    .footer_content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer_info {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer_info p {
+        margin: 5px 0;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .footer_nav {
+        box-sizing: border-box;
+        width: 100%;
+        border-top: 1px solid #c5a77a;
+        padding-top: 15px;
+    }
+
+    .footer_links {
+        justify-content: center;
+        gap: 8px 15px;
+    }
+
+    .footer_links a {
+        font-size: 13px;
+        padding: 5px 0;
+    }
+
+    .footer_name {
+        margin-top: 15px;
+        padding-top: 10px;
+        font-size: 12px;
+    }
 
 }
