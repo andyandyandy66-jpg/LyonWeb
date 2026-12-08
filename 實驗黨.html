@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>Lyon 網站</title>
+    <style>
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 25px;
+            background-color: white;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: goldenrod;
+        }
+
+        main {
+            width: 80%;
+            margin: 40px auto;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 導覽列 -->
+    <nav>
+        <a href="/?page=home" data-page="home">公告</a>
+        <a href="/?page=about" data-page="about">關於Lyon</a>
+        <a href="/?page=experience" data-page="experience">經歷·專長</a>
+        <a href="/?page=service" data-page="service">服務項目</a>
+        <a href="/?page=price" data-page="price">收費方式</a>
+        <a href="/?page=faq" data-page="faq">常見Q&A</a>
+        <a href="/?page=booking" data-page="booking">立即預約</a>
+    </nav>
+
+    <!-- 切換內容的區域 -->
+    <main id="content"></main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
