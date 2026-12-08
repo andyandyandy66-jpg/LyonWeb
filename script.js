@@ -539,3 +539,30 @@ function bigMap() {
     });
 
 }
+
+// 漢堡選單==================================================
+
+const menuBtn = document.querySelector(".menu_btn");
+const mobileMenu = document.querySelector(".mylist");
+
+menuBtn.addEventListener("click",()=>{
+    const isOpen = mobileMenu.classList.toggle("active");
+
+    menuBtn.textContent = isOpen ? "Ｘ" : "☰";
+
+    menuBtn.setAttribute("aria-expanded, isOpen");
+    menuBtn.setAttribute(
+        "aria-label",
+        isOpen ? "關閉選單" : "開啟選單"
+    );
+});
+
+mobileMenu.querySelectorAll("a").forEach(function(link){
+    link.addEventListener("click", ()=>{
+        mobileMenu.classList.remove("active")
+        menuBtn.textContent = "☰";
+
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.setAttribute("aria-label", "開啟選單");
+    })
+})

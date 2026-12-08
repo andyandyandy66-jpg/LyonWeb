@@ -1,207 +1,64 @@
-/* 里昂．悠然 — 全站響應式設定，放在 style.css 之後 */
-/* 1. 平板與較窄的桌面 */
-@media (max-width: 1200px) {
-    *, *::before, *::after { box-sizing: border-box; }
-    #content { width: 100%; min-width: 0; flex: 1; }
-    /* 2. 共用頁首、導覽列、頁尾 */
-    .round_logo { width: 200px; height: 120px; }
-    .mylist { gap: 12px; flex-wrap: wrap; align-items: center; }
-    .mylist a { display: block; padding: 5px; white-space: nowrap; }
-    .footer_content { gap: 16px; }
-    .footer_info, .footer_nav { min-width: 0; }
-    .footer_info { overflow-wrap: anywhere; }
-    /* 3. 關於老師 */
-    .lyonbox { width: 94%; margin: 24px auto; gap: 24px; align-items: center; }
-    .lyonfont, .lyonbox > div:last-child { flex: 1; min-width: 0; }
-    .lyonpic { display: block; width: 100%; max-width: 100%; min-width: 0; min-height: 0; height: auto; max-height: 700px; object-fit: contain; margin: 0; border-radius: 30px; }
-    .lyontitle { margin: 0; padding: 0; width: 100%; }
-    .en_lyon { display: block; padding: 0; font-size: clamp(24px, 3vw, 36px); letter-spacing: 3px; }
-    .lyontitle h3 { padding: 0; font-size: clamp(28px, 4vw, 44px); letter-spacing: 2px; margin-bottom: 20px; }
-    .about_box { width: 100%; min-width: 0; height: 400px; margin: 0; padding: 20px; border-radius: 30px; }
-    .about_box p { padding: 0; font-size: 22px; line-height: 1.8; }
-    /* 4. 公告 */
-    .post_box { width: 94%; margin: 0 auto 24px; }
-    .en_news { font-size: 64px; letter-spacing: 5px; }
-    .news { font-size: 36px; }
-    .news_post { gap: 24px; }
-    .news_date { flex: 0 0 120px; padding-right: 12px; }
-    .news_day { font-size: 56px; line-height: 1.2; }
-    .news_month { font-size: 18px; }
-    .news_info { min-width: 0; }
-    .news_tag { font-size: 22px; letter-spacing: 2px; }
-    .news_text { font-size: 28px; overflow-wrap: anywhere; }
-    .news_arrow { flex-shrink: 0; width: 32px; margin-top: 0; }
-    /* 5. 證照 */
-    .myProfession { padding: 24px; }
-    .pro_main #pro_img { flex: 1; width: 0; min-width: 0; min-height: 0; height: clamp(220px, 45vw, 500px); }
-    .small_img { max-width: 100%; margin: 0 auto; }
-    /* 6. 課程 */
-    .course_list { width: 92%; min-width: 0; margin: 30px auto; overflow: hidden; }
-    .course_menu { position: static; flex-wrap: wrap; gap: 8px; padding: 10px; }
-    .course_menu button { padding: 10px; }
-    .course_item { gap: 24px; padding: 30px 0; scroll-margin-top: 200px; }
-    .course_img { min-width: 0; }
-    .course_text h3 { font-size: 24px; }
-    .course_text p { font-size: 18px; letter-spacing: 1px; }
-    /* 7. 收費 */
-    .warning_list { padding: 0; gap: 16px; }
-    /* 8. QA */
-    .reaction_list li { margin-left: 0; }
-    .QA_Qtext, .QA_Atext { min-width: 0; overflow-wrap: anywhere; }
-    /* 9. 位置 */
-    .map_top { gap: 24px; }
-    .left_map, .right_map { min-width: 0; }
-    .img_list { gap: 16px; }
-    /* 10. 預約 */
-    .lyon_phone, .lyon_line { min-width: 0; }
+/* 頁首區 ======================================= */
+/* 平板1024px */
+
+@media (max-width: 1024px){
+
+        .round_logo{
+            width:200px;
+            height: auto;
+        }   
+        
+        .mylist{
+            gap: 15px;
+        }
 }
 
-/* 手機版：以下覆蓋平板設定 */
-@media (max-width: 768px) {
-    body { background-attachment: scroll; background-size: cover; }
-    /* 頁首：純 CSS 四欄兩列，不新增 JS */
-    .round_logo { width: 150px; height: 90px; }
-    .mylist { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; padding: 6px; text-align: center; }
-    .mylist a { font-size: 13px; padding: 9px 0; }
-    .footer { padding: 16px; }
-    .footer_content { flex-direction: column; align-items: stretch; gap: 16px; }
-    .footer_info { text-align: center; }
-    .footer_links { justify-content: center; gap: 10px 14px; }
-    .footer_links a { padding: 4px 0; }
-    /* 關於老師 */
-    .lyonbox { flex-direction: column; gap: 20px; }
-    .lyonfont, .lyonbox > div:last-child { flex: none; width: 100%; }
-    .lyontitle { text-align: center; }
-    .en_lyon { font-size: 26px; margin-top: 0; }
-    .lyontitle h3 { font-size: 30px; }
-    .lyonfont h3::after { margin: 10px auto; }
-    .about_box { height: auto; padding: 16px; border-radius: 20px; }
-    .about_box p { font-size: 16px; }
-    .lyonpic { width: 100%; max-width: 440px; margin: 0 auto; border-radius: 20px; }
-    .lyonpic:hover { transform: none; }
-    /* 公告 */
-    .en_news { font-size: clamp(32px, 8vw, 48px); letter-spacing: 2px; }
-    .news { font-size: 26px; letter-spacing: 4px; }
-    .news_post { gap: 10px; padding: 12px 4px; }
-    .news_date { flex-basis: 76px; width: 76px; padding-right: 6px; }
-    .news_day { font-size: 38px; }
-    .news_month { font-size: 11px; letter-spacing: 0; }
-    .news_tag { font-size: 14px; letter-spacing: 1px; }
-    .news_text { font-size: 17px; letter-spacing: 0; line-height: 1.6; }
-    .news_arrow { width: 20px; font-size: 20px; }
-    .news_post:hover .news_arrow { transform: none; }
-    .postBox { width: 94%; padding: 30px 16px 20px; border-top-width: 18px; }
-    .close_box { top: 0; right: 8px; }
-    #box_date { font-size: 13px; letter-spacing: 1px; }
-    #box_title { font-size: 22px; }
-    #boxContent { font-size: 16px; }
-    #close_post { font-size: 16px; margin-top: 20px; }
-    /* 證照 */
-    .myProfession { width: 96%; padding: 20px 8px; }
-    .pro_title h1 { font-size: 28px; }
-    .pro_title h2 { font-size: 22px; }
-    .pro_main { gap: 6px; }
-    .pro_main #pro_img { height: clamp(200px, 65vw, 400px); }
-    .pro_main #pro_prev, .pro_main #pro_next { width: 36px; height: 36px; font-size: 20px; padding: 0; }
-    .pro_sm_img { width: 90px; height: 68px; }
-    .pro_box #box_img { max-width: 94vw; max-height: 78vh; }
-    .pro_box #pro_clsBox, .img_cls { top: 10px; right: 12px; font-size: 32px; }
-    /* 課程 */
-    .course_title h1 { font-size: 27px; letter-spacing: 1px; overflow-wrap: anywhere; }
-    .course_title h2 { font-size: 22px; }
-    .course_title h2::after { width: 60%; }
-    .course_menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
-    .course_menu button { font-size: 14px; padding: 10px 4px; }
-    .course_list { margin: 16px auto; }
-    .course_item, .course_item:nth-child(even) { flex-direction: column; gap: 16px; padding: 24px 0; scroll-margin-top: 180px; }
-    .course_img, .course_text { flex: none; width: 100%; }
-    .course_text h3 { font-size: 21px; margin-bottom: 12px; }
-    .course_text p { font-size: 16px; line-height: 1.8; letter-spacing: 0; }
-    .course_item:nth-child(n) .course_img, .course_item:nth-child(n) .course_text { transform: translateY(15px); }
-    .course_item.show .course_img, .course_item.show .course_text { transform: translateY(0); }
-    /* 收費 */
-    .price_page { width: 94%; padding: 20px 8px; }
-    .priceTitle { margin-bottom: 28px; }
-    .priceTitle h1 { font-size: 44px; }
-    .priceTitle h2 { font-size: 24px; }
-    .price_list { gap: 24px; }
-    .price_list h3 { font-size: 22px; }
-    .min_price { gap: 8px; }
-    .price_time { font-size: 16px; }
-    .price_money { font-size: 20px; }
-    .manyCourse { font-size: 18px; text-align: center; }
-    .warning { width: 94%; padding-bottom: 24px; }
-    .warning_title { margin-bottom: 20px; }
-    .warning h3 { font-size: 28px; }
-    .warning_box { padding: 20px 16px; border-radius: 20px; }
-    .warning_p { font-size: 18px; margin-bottom: 16px; }
-    .warning_list { grid-template-columns: 1fr; grid-template-rows: none; grid-auto-flow: row; gap: 10px; }
-    .warning_list li { font-size: 16px; }
-    /* QA：保留 active 控制，不修改 display */
-    .QApage { width: 94%; margin: 24px auto; }
-    .QAtitle { margin-bottom: 24px; }
-    .QAtitle h1 { font-size: 28px; }
-    .QAtitle h2 { font-size: 20px; }
-    .QAtab { font-size: 16px; padding: 14px 6px; min-width: 0; }
-    .QAcontent { padding: 14px; }
-    .QA_box h3 { font-size: 20px; margin-bottom: 20px; }
-    .reaction_list { margin: 12px 0; }
-    .reaction_list li { align-items: flex-start; font-size: 16px; padding: 12px 0; gap: 8px; }
-    .reaction_list li::before { font-size: 23px; width: 30px; }
-    .reaction_notice { margin: 16px 0; padding: 14px; border-top-width: 10px; }
-    .reaction_notice h4, .reaction_notice p { font-size: 16px; }
-    .QA_group { margin: 20px 0; }
-    .QA_title { gap: 12px; }
-    .QA_num { font-size: 30px; }
-    .QA_title h3 { font-size: 22px; margin: 0; }
-    .QA_title p { font-size: 16px; letter-spacing: 1px; }
-    .QA_item { margin-bottom: 16px; border-radius: 12px; }
-    .QA_Q, .QA_A { gap: 8px; padding: 12px; }
-    .QA_Q, .QA_Atext { font-size: 16px; line-height: 1.7; }
-    .QA_mark, .QA_icon { font-size: 20px; flex-shrink: 0; }
-    /* 位置 */
-    .map { width: 94%; margin: 24px auto; }
-    .map_title, .map_guide { margin-bottom: 20px; }
-    .map_title h1, .map_guide h1 { font-size: 30px; }
-    .map_title h2, .map_guide h2 { font-size: 22px; }
-    .map_top { flex-direction: column; gap: 24px; }
-    .map iframe { height: 300px; }
-    .map_down { margin-top: 30px; padding-top: 24px; }
-    .img_list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-    .route_card p { font-size: 15px; padding: 6px; }
-    .route_card span { font-size: 15px; }
-    .route_card img { object-fit: cover; }
-    .big_img img { max-width: 94%; max-height: 78vh; }
-    /* 預約 */
-    .reservation_page { width: 94%; margin: 24px auto; }
-    .reservation_title h1 { font-size: 36px; letter-spacing: 2px; }
-    .reservation_title h2 { font-size: 26px; }
-    .reservation_content { padding: 16px; margin-bottom: 24px; }
-    .reservation_content h3 { font-size: 22px; margin-bottom: 10px; }
-    .reservation_content p { font-size: 16px; line-height: 1.7; }
-    .reservation_call { flex-direction: column; padding: 0; }
-    .lyon_phone, .lyon_line { flex: none; width: 100%; padding: 24px 12px; }
-    .lyon_phone { border-right: none; border-bottom: 1px solid #c5a77a; }
-    .lyon_QR { width: 160px; max-width: 100%; }
-}
+/* 手機 768px */
 
-/* 極窄手機 */
-@media (max-width: 360px) {
-    .mylist a { font-size: 12px; }
-    .img_list { grid-template-columns: 1fr; }
-    .reservation_title h1 { font-size: 30px; }
-}
-/* 橫向手機：避免固定頁首占滿高度 */
-@media (max-width: 1200px) and (max-height: 500px) {
-    header { position: static; }
-    .course_item { scroll-margin-top: 12px; }
-}
-
-/* 窄螢幕避免原本觀察器的 300px rootMargin 造成內容一直隱藏
-@media (max-width: 1200px) {
-    .course_item:nth-child(n) .course_img,
-    .course_item:nth-child(n) .course_text {
-        opacity: 1;
-        transform: none;
+@media(max-width: 768px){
+    
+    .round_logo{
+        width: 150px;
+        height: auto;
     }
-} */
+
+    .navbar{
+        background-color: bisque;
+    }
+
+    .menu_btn{
+        display: block;
+        margin-left: auto;
+        padding: 5px 20px;
+        font-size: 30px;
+        background-color: transparent;
+        color: rgb(105, 100, 100); 
+        border: none;
+        cursor: pointer;
+    }
+
+    .mylist{
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 0;
+    }
+
+    .mylist.active{
+        display: flex;
+    }
+
+    .mylist li{
+        text-align: center;
+        border-top: 1px solid burlywood;
+    }
+
+
+    .mylist a{
+        display: block;
+        padding: 12px;
+    }
+
+
+}
