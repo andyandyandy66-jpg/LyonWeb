@@ -27,22 +27,52 @@ async function showpage(page) {
 
 
     try {
-        const response = await fetch("./pages/" + page + ".html");
+        // ==========為了雙擊可以開啟新增的=======
+        let html;
 
-        if (!response.ok) {
-            throw new Error("無法讀取頁面");
-            // throw（拋出例外） 搭配 new（建立物件實例） 
-            // throw new Error('錯誤訊息')
+        if (location.protocol === "file:") {
+            html = await Promise.resolve(pageContents[page]);
+        } else {
+            // ==========為了雙擊可以開啟新增的=======
+
+
+            const response = await fetch("./pages/" + page + ".html");
+
+            if (!response.ok) {
+                throw new Error("無法讀取頁面");
+                // throw（拋出例外） 搭配 new（建立物件實例） 
+                // throw new Error('錯誤訊息')
+            }
+
+
+            // 把 HTML 轉成文件
+            // ==========如果不需要雙擊開啟了前面+const宣告html=======
+            html = await response.text();
+            // ===================================
         }
+        // // ==========為了雙擊可以開啟新增的=======
 
 
-        // 把 HTML 轉成文件
-        const html = await response.text();
+        if (html === undefined) {
+            throw new Error("無法讀取頁面");
+        }
 
         clearObserver()
 
 
         content.innerHTML = html;
+
+
+        // ==========為了雙擊可以開啟新增的=======
+        content.querySelectorAll("img[src^='../']").forEach(function (img) {
+
+            const src = img.getAttribute("src");
+
+            img.setAttribute("src", src.replace("../", "./"));
+
+        });
+        // ==========為了雙擊可以開啟新增的=======
+
 
         // 切換到每一頁要呼叫的函式區=========================
         if (page === "Profession") {
@@ -104,7 +134,7 @@ window.addEventListener("popstate", function () {
 
     const newURL = new URLSearchParams(location.search);
 
-    showpage(newURL.get(page) || "post");
+    showpage(newURL.get(page) || "about");
 
 });
 
@@ -545,7 +575,7 @@ function bigMap() {
 const menuBtn = document.querySelector(".menu_btn");
 const mobileMenu = document.querySelector(".mylist");
 
-menuBtn.addEventListener("click",()=>{
+menuBtn.addEventListener("click", () => {
     const isOpen = mobileMenu.classList.toggle("active");
 
     menuBtn.textContent = isOpen ? "Ｘ" : "☰";
@@ -557,8 +587,8 @@ menuBtn.addEventListener("click",()=>{
     );
 });
 
-mobileMenu.querySelectorAll("a").forEach(function(link){
-    link.addEventListener("click", ()=>{
+mobileMenu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", () => {
         mobileMenu.classList.remove("active")
         menuBtn.textContent = "☰";
 
